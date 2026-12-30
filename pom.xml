@@ -14,7 +14,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.1.2</version>
+        <version>4.2.1</version>
     </parent>
 
     <properties>
@@ -25,14 +25,13 @@
         <sonar.projectKey>InseeFr_Public-Enemy-Back-Office</sonar.projectKey>
         <sonar.host.url>https://sonarcloud.io</sonar.host.url>
         <sonar.java.binaries>target</sonar.java.binaries>
-        <revision>3.5.3</revision>
+        <revision>3.5.4</revision>
 
         <!-- Version properties not managed by Spring Boot -->
-        <springdoc-openapi-ui.version>3.2.0</springdoc-openapi-ui.version>
+        <springdoc-openapi-ui.version>3.3.1</springdoc-openapi-ui.version>
 
         <!-- !!! Version properties overridden from Spring Boot !!! -->
         <postgresql.version>42.7.13</postgresql.version>
-        <tomcat.version>11.0.25</tomcat.version>
     </properties>
 
     <dependencies>
@@ -228,7 +227,7 @@
                     <dependency>
                         <groupId>org.postgresql</groupId>
                         <artifactId>postgresql</artifactId>
-                        <version>42.7.14</version>
+                        <version>42.7.15</version>
                     </dependency>
                 </dependencies>
                 <configuration>

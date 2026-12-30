@@ -47,9 +47,6 @@ spring:
     codecs:
       max-in-memory-size: 10000KB
   # to make springfox work
-  mvc:
-    pathmatch:
-      matching-strategy: ANT_PATH_MATCHER
   security:
     oauth2:
       resourceserver:
